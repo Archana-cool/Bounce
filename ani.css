@@ -1,0 +1,97 @@
+body{
+    background-color: bisque;
+}
+.top{
+    position: relative;
+    top: 300px;
+    animation-iteration-count: infinite;
+}
+.a{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: b-letter;
+    animation-duration: 1s;
+    position: relative;
+    left: 500px;
+    text-shadow: 0 3px 3px black;
+
+}
+@keyframes b-letter{
+ 0%   {left:500px;}
+ 100% {left:500px; bottom:30px;}
+}
+.b{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: o-letter;
+    position: relative;
+    left: 503px;
+    right: 200px;
+    animation-delay: 0.5s;
+    animation-duration:1s ;
+    text-shadow: 0 3px 3px black;
+    }
+@keyframes o-letter{
+ 0%   {left:503px;}
+ 100% {left:503px; bottom:30px;}
+}
+.c{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: u-letter;
+    position: relative;
+    left: 503px;
+    right: 200px;
+    animation-delay: 1s;
+    animation-duration:1s ;
+    text-shadow: 0 3px 3px black;
+    }
+@keyframes u-letter{
+ 0%   {left:503px;}
+ 100% {left:503px; bottom:30px;}
+}
+.d{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: n-letter;
+    position: relative;
+    left: 503px;
+    right: 200px;
+    animation-delay: 1.5s;
+    animation-duration:1s ;
+    text-shadow: 0 3px 3px black;
+    }
+@keyframes n-letter{
+ 0%   {left:503px;}
+ 100% {left:503px; bottom:30px;}
+}
+.e{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: c-letter;
+    position: relative;
+    left: 503px;
+    right: 200px;
+    animation-delay: 2s;
+    animation-duration:1s ;
+    text-shadow: 0 3px 3px black;
+    }
+@keyframes c-letter{
+ 0%   {left:503px;}
+ 100% {left:503px; bottom:30px;}
+}
+.f{
+    font-size: 300%;
+    color: darkblue;
+    animation-name: e-letter;
+    position: relative;
+    left: 503px;
+    right: 200px;
+    animation-delay: 2.5s;
+    animation-duration:1s ;
+    text-shadow: 0 3px 3px black;
+    }
+@keyframes e-letter{
+ 0%   {left:503px;}
+ 100% {left:503px; bottom:30px;}
+}
